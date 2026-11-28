@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "fr.nudger/nudger",
+  "title": "Nudger",
+  "description": "Eco product comparison for France: ImpactScore /20, EU energy labels, prices, used offers.",
+  "version": "1.0.0",
+  "websiteUrl": "https://nudger.fr/assistant-ia",
+  "repository": {
+    "url": "https://github.com/open4good/nudger-mcp",
+    "source": "github",
+    "id": "1476062098"
+  },
+  "icons": [
+    {
+      "src": "https://nudger.fr/nudger-icon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.nudger.fr/mcp?client=registry"
+    }
+  ]
+}

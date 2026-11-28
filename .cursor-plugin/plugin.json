@@ -1,0 +1,14 @@
+{
+  "name": "nudger",
+  "version": "1.0.0",
+  "description": "Eco product comparison for France: ImpactScore out of 20, EU energy class, prices, used and refurbished offers. Read-only, no account.",
+  "author": {
+    "name": "Nudger"
+  },
+  "homepage": "https://nudger.fr/assistant-ia",
+  "repository": "https://github.com/open4good/nudger-mcp",
+  "license": "MIT",
+  "keywords": ["sustainability", "shopping", "product-comparison", "energy-label", "refurbished", "france"],
+  "logo": "assets/logo.png",
+  "mcpServers": ".mcp.json"
+}

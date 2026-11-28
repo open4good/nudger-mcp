@@ -1,0 +1,10 @@
+{
+  "name": "nudger-mcp",
+  "version": "1.0.0",
+  "description": "Eco product comparison for France: ImpactScore out of 20, EU energy class, prices, used and refurbished offers.",
+  "mcpServers": {
+    "nudger": {
+      "httpUrl": "https://mcp.nudger.fr/mcp?client=gemini"
+    }
+  }
+}
