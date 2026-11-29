@@ -35,6 +35,7 @@ source code is in the [open4goods monorepo](https://github.com/open4good/open4go
 | `get_product` | ImpactScore and criteria, energy class, attributes, new and used offers, price trend |
 | `compare_products` | 2 or 3 products side by side |
 | `find_used_alternatives` | Used and refurbished offers of a product, and the saving against new |
+| `find_better_alternatives` | Higher-rated products of the same category and comparable use (size, price) |
 | `price_advice` | Current price against its history |
 | `explain_impact_score` | Methodology, criteria weights and position levels of a category |
 | `get_category_stats` | Product counts, new price quartiles and ImpactScore distribution of a category |
