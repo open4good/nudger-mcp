@@ -1,5 +1,7 @@
 # Nudger MCP server
 
+[![Nudger MCP connector](https://glama.ai/mcp/connectors/fr.nudger/nudger/badges/score.svg)](https://glama.ai/mcp/connectors/fr.nudger/nudger)
+
 <img src="assets/logo.png" alt="Nudger" width="96" align="right">
 
 [Nudger](https://nudger.fr) is a French product comparison site that rates products by their
