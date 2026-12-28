@@ -18,7 +18,7 @@ Nudger is a hosted remote MCP server. There is nothing to clone, build or run, a
 }
 ```
 
-3. Save the file. The client connects and lists 9 read-only tools, `list_categories` among them.
+3. Save the file. The client connects and lists 10 read-only tools, `list_categories` among them.
 4. To check it, ask: « Quels sont les lave-linge les mieux notés à l'Impact Score ? » The answer
    comes in French, from the covered categories only.
 
