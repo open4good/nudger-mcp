@@ -43,9 +43,9 @@ source code is in the [open4goods monorepo](https://github.com/open4good/open4go
 
 All tools are read-only (`readOnlyHint`).
 
-Covered categories: TVs, ovens, smartphones, dishwashers, washing machines, refrigerators and
-air conditioners. Outside these, the tools say that Nudger does not rate the product instead of
-inventing a score.
+Covered categories: TVs, ovens, smartphones, dishwashers, washing machines, refrigerators, wine
+coolers, air conditioners and freezers. Outside these, the tools say that Nudger does not rate the
+product instead of inventing a score.
 
 ## Install
 
@@ -54,7 +54,9 @@ not identify you.
 
 ### Claude (claude.ai, desktop and mobile)
 
-Customize > Connectors > + Add > Add custom connector. Name `Nudger`, URL
+[Add from the Claude directory](https://claude.ai/directory/nudger).
+
+Or as a custom connector: Customize > Connectors > + Add > Add custom connector. Name `Nudger`, URL
 `https://mcp.nudger.fr/mcp?client=claude`, authentication: none.
 
 ### Claude Code
